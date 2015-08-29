@@ -1,0 +1,13 @@
+A collection of references, describing where the design and standards of Torque came from:
+
+### API Design
+(Consumer-Centric APIs)[https://thomashunter.name/consumer-centric-api-design/Consumer-Centric%20API%20Design%20v0.3.1.pdf]
+(Easily-consumed collection of good ideas - not to be taken as gospel)[http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api]
+
+### User Management & Auth{entication,orization}
+(OAuth2.0 for Authentication)[http://oauth.net/articles/authentication/]
+
+### Web Requests
+(Handling errors and avoiding globals)[http://elithrar.github.io/article/http-handler-error-handling-revisited/]
+(Handling errors using typed functions)[http://blog.golang.org/error-handling-and-go] 
+* Also good for coming to understand `type ThisFunction (signature)` usage; it's like a wrapper or proxy for the underlying function
