@@ -1,0 +1,1 @@
+* sqlx.DB was failing to delete records on timestamp. Turns out I had precision set to 0 on the postgres column, and Go was out-precisioning its ability to match.
