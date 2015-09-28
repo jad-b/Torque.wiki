@@ -26,3 +26,12 @@ Pros:
 Cons:
 * May risk more frustrated clients - "Why isn't this returning something?". Needs good documentation and error messages.
 
+
+### Upon Reflection
+Sounds like Option #2, Client Responsibility, is what I'll be going with. This means the workflow will look something like...
+
+0) Target record has a DB table schema with a `timestamp[(0|3)?]`, where the timestamp either has second, milli, or microsecond precision
+1) Client sends request with timestamp query
+2) Server parses timestamp query, trying a range of formats from most-to-least precise
+3) Server queries DB; if found, return record; if not found, send error. Error message for timestamp records need to include a warning about this behavior.
+
