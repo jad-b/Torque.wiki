@@ -5,6 +5,9 @@ A collection of references, describing where the design and standards of Torque 
 
 [Easily-consumed collection of good ideas - not to be taken as gospel](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api)
 
+### Front-End Design
+[Thin-Server Style Single-Page Application](https://jamesgdriscoll.wordpress.com/2013/12/20/thin-server-architecture/)
+
 ### User Management & Auth{entication,orization}
 [OAuth2.0 for Authentication](http://oauth.net/articles/authentication/)
 
