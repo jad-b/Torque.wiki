@@ -12,9 +12,11 @@ A collection of references, describing where the design and standards of Torque 
 [OAuth2.0 for Authentication](http://oauth.net/articles/authentication/)
 
 ### Web Requests
+Good place to start: [Writing HTTP Middleware In Go](https://justinas.org/writing-http-middleware-in-go/)
 
 [Handling errors and avoiding globals](http://elithrar.github.io/article/http-handler-error-handling-revisited/)
 
 [Handling errors using typed functions](http://blog.golang.org/error-handling-and-go)
+
 
 * Also good for coming to understand `type ThisFunction (signature)` usage; it's like a wrapper or proxy for the underlying function
