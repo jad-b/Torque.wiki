@@ -20,3 +20,6 @@ Good place to start: [Writing HTTP Middleware In Go](https://justinas.org/writin
 
 
 * Also good for coming to understand `type ThisFunction (signature)` usage; it's like a wrapper or proxy for the underlying function
+
+### Testing
+Slides presentation from Google Test Engineer: [Move Fast & Don't Break Things](https://docs.google.com/presentation/d/15gNk21rjer3xo-b1ZqyQVGebOp_aPvHU3YH7YnOMxtE/edit#slide=id.g437663ce1_53_215)
